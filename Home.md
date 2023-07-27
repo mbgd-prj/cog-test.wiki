@@ -64,3 +64,17 @@ $ c xyva l g Rv0867c
 >Rv0867c_1
 >Rv0867c_2
 ```
+
+```
+BH0055_1
+BH0759
+BS_yabE_1
+BS_yubC
+BS_yunL_2
+DR1160
+ML0240_1
+mll2280
+Rv1009_1
+Rv1065
+VC0788
+```
