@@ -66,7 +66,7 @@ $ c xyva l g Rv0867c
 ```
 ↑　これら2遺伝子(4ドメイン)が、COGs/COG* からは消えている. なぜかは分からない. どこかのクラスターに入らなければ、切断もされないはずだが.
 
-さらに、COGs.txtには、以下の11ドメインが含まれていない.
+さらに、COGs.txtには、11ドメインが含まれていない. ↓
 ```
 $ diff =(c ../processed_data/cog l gv '#' l cut 2 : l sort) =(c COGs/* l g '>' l s 's/^>//' l sort) l g '>' l cut 2
 BH0055_1
@@ -82,7 +82,7 @@ Rv1065
 VC0788
 ```
 
-これに対応して、以下の4つのクラスタが、COG.txtから消えていた. ↓ 
+これに対応して、4つのクラスタがCOG.txtから消えていた. ↓ 
 ```
 $ diff =(c ../processed_data/cog l pgv '^#' l cut 1 l uniq) =(ls COGs) l g '>' l cut 2
 COG3583
