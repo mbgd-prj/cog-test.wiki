@@ -81,3 +81,11 @@ Rv1009_1
 Rv1065
 VC0788
 ```
+
+```
+$ diff =(c ../processed_data/cog l pgv '^#' l cut 1 l uniq) =(ls COGs) l g '>' l cut 2
+COG3583
+COG3648
+COG3690
+COG3805
+```
