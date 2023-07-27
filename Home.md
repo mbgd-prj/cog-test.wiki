@@ -68,6 +68,7 @@ $ c xyva l g Rv0867c
 
 さらに、COGs.txtには、以下の11ドメインが含まれていない. これらは、シングルトンなのだろうか?
 ```
+$ diff =(c ../processed_data/cog l gv '#' l cut 2 : l sort) =(c COGs/* l g '>' l s 's/^>//' l sort) l g '>' l cut 2
 BH0055_1
 BH0759
 BS_yabE_1
