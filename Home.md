@@ -82,6 +82,7 @@ Rv1065
 VC0788
 ```
 
+以下の4つのクラスタが、COG.txtから消えていた.
 ```
 $ diff =(c ../processed_data/cog l pgv '^#' l cut 1 l uniq) =(ls COGs) l g '>' l cut 2
 COG3583
