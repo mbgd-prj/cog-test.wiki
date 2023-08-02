@@ -41,6 +41,11 @@ VC0788
 ```
 
 `xyva`には全ての配列が含まれている. どのCOGにも属さない配列も含まれている.
+```
+$ wc -l =(c xyva l ../bin/fasta_to_tsv.pl l sort) =(c COGs/* l ../bin/fasta_to_tsv.pl l sort)
+  108091
+   77114
+```
 
 どのような遺伝子が、ドメインに区切られているかを見る.
 ```
