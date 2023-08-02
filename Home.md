@@ -26,6 +26,11 @@ $ ls COGs | wc -l
 ```
 ↑ `COGs/` 以下の方が、クラスターが4つ多い.
 
+```
+$ c COGs/* l g '^>' l wc -l
+77114
+```
+
 差分は以下のようにして分かる. ↓
 ```
 $ diff =(c ../processed_data/cog l pgv '^#' l cut 1 l uniq) =(ls COGs) l g '>' l cut 2
