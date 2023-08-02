@@ -66,6 +66,10 @@ $ c xyva l g '>' l wc -l
 $ diff =(c xyva l ../bin/fasta_to_tsv.pl l sort) =(c COGs/* l ../bin/fasta_to_tsv.pl l sort)
 ```
 
+遺伝子数は? ↓
+```
+```
+
 
 ## 検証作業
 どの程度の遺伝子で、ドメイン分割が生じているかを見る.
