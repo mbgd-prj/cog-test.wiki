@@ -23,6 +23,24 @@ COG3805
 ```
 なぜ消えているのだろうか. アノテーションが付けられなかったのだろうか. ちなみに各クラスターのメンバー数は、それぞれ4,3,2,2であり、小さなクラスターではある.
 
+
+これに対応して、11ドメインがCOGs.txtから消えていた. ↓
+```
+$ diff =(c ../processed_data/cog l gv '#' l cut 2 : l sort) =(c COGs/* l g '>' l s 's/^>//' l sort) l g '>' l cut 2
+BH0055_1
+BH0759
+BS_yabE_1
+BS_yubC
+BS_yunL_2
+DR1160
+ML0240_1
+mll2280
+Rv1009_1
+Rv1065
+VC0788
+```
+
+
 どのような遺伝子が、ドメインに区切られているかを見る.
 ```
 $ c xyva l g '>' l s 's/^>//' l pg '_\d+$' l s 's/_(\d+)$/\t$1/' l sort -k1,1 -k2,2n l r.wrap_field2.rb l cut 2 l fr
@@ -90,19 +108,3 @@ $ c xyva l g Rv0867c
 >Rv0867c_2
 ```
 ↑　これら2遺伝子(4ドメイン)が、COGs/COG* からは消えている. なぜかは分からない. どこかのクラスターに入らなければ、切断もされないはずだが.
-
-さらに、COGs.txtには、11ドメインが含まれていない. ↓
-```
-$ diff =(c ../processed_data/cog l gv '#' l cut 2 : l sort) =(c COGs/* l g '>' l s 's/^>//' l sort) l g '>' l cut 2
-BH0055_1
-BH0759
-BS_yabE_1
-BS_yubC
-BS_yunL_2
-DR1160
-ML0240_1
-mll2280
-Rv1009_1
-Rv1065
-VC0788
-```
