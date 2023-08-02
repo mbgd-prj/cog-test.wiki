@@ -1,5 +1,6 @@
 # COG 2002
 
+## クラスター情報
 基本的には `COGs.txt` に、クラスター情報が書かれている.
 ```
 $ cat COGs.txt | pg '^\S+ COG\d+ ' | wc
