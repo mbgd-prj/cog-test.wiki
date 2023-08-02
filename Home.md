@@ -60,6 +60,7 @@ $ wc -l =(c xyva l ../bin/fasta_to_tsv.pl l sort) =(c COGs/* l ../bin/fasta_to_t
    77114
 ```
 
+## 検証作業
 どのような遺伝子が、ドメインに区切られているかを見る.
 ```
 $ c xyva l g '>' l s 's/^>//' l pg '_\d+$' l s 's/_(\d+)$/\t$1/' l sort -k1,1 -k2,2n l r.wrap_field2.rb l cut 2 l fr
