@@ -24,9 +24,9 @@ $ c cog_2002.tsv l gv '#' l wc -l
 $ ls COGs | wc -l
 3311
 ```
-↑ `COGs/` 以下の方が、クラスターが多い.
+↑ `COGs/` 以下の方が、クラスターが4つ多い.
 
-4つのクラスタがCOG.txtから消えていた. ↓ 
+差分は以下のようにして分かる. ↓
 ```
 $ diff =(c ../processed_data/cog l pgv '^#' l cut 1 l uniq) =(ls COGs) l g '>' l cut 2
 COG3583
@@ -36,8 +36,7 @@ COG3805
 ```
 なぜ消えているのだろうか. アノテーションが付けられなかったのだろうか. ちなみに各クラスターのメンバー数は、それぞれ4,3,2,2であり、小さなクラスターではある.
 
-
-これに対応して、11のドメインがCOGs.txtから消えていた. ↓
+COGs.txtになく、COG/COG*に配列情報のみがあるのは、以下の11のドメインである. ↓
 ```
 $ diff =(c ../processed_data/cog l gv '#' l cut 2 : l sort) =(c COGs/* l g '>' l s 's/^>//' l sort) l g '>' l cut 2
 BH0055_1
