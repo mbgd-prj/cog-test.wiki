@@ -102,15 +102,11 @@ $ c xyva l g '>' l s 's/^>//' l pg '_\d$' l s 's/_(\d)$/\t$1/' l sort -k1,1 -k2,
 ```
 
 ```
-$ c xyva l g '>' l s 's/^>//' l pgv '_\d$' l wc -l
-100814
 $ c xyva l g '>' l s 's/^>//' l pg '_\d$' l s 's/_(\d)$/\t$1/' l sort -k1,1 -k2,2n l r.wrap_field2.rb l wc -l
 3286
 ```
 
 ```
-$ cal '100814+3286'
-104100
 $ cal '3286/(100814+3286)'
 .03156580211335254562
 ```
