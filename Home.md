@@ -54,11 +54,11 @@ VC0788
 ```
 なぜ消えているのだろうか. アノテーションが付けられなかったのだろうか. ちなみに各クラスターのメンバー数は、それぞれ4,3,2,2であり、小さなクラスターではある.
 
-`xyva`には全ての配列が含まれている. どのCOGにも属さない配列も含まれている.
+さらに、`xyva`を見ると、どのCOGにも属さない配列もが含まれている.
+
+差分は以下のようにして分かる. ↓
 ```
-$ wc -l =(c xyva l ../bin/fasta_to_tsv.pl l sort) =(c COGs/* l ../bin/fasta_to_tsv.pl l sort)
-  108091
-   77114
+$ diff =(c xyva l ../bin/fasta_to_tsv.pl l sort) =(c COGs/* l ../bin/fasta_to_tsv.pl l sort)
 ```
 
 ## 検証作業
