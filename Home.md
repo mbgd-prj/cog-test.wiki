@@ -5,7 +5,7 @@
 $ cat COGs.txt | pg '^\S+ COG\d+ ' | wc
 3307
 ```
-
+扱いやすいTSV形式に、整えておく.
 ```
 $ ../bin/parse_cogs_txt.pl COGs.txt > ../processed_data/cog_2002.tsv
 ```
