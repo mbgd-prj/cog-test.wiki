@@ -6,6 +6,10 @@ $ cat COGs.txt | pg '^\S+ COG\d+ ' | wc
 3307
 ```
 
+```
+$ ../bin/parse_cogs_txt.pl COGs.txt > ../processed_data/cog_2002.tsv
+```
+
 また、`COGs/` 以下には、クラスター毎のファイルがあり、ドメインの配列が収められている。配列は、遺伝子全長ではなく、ドメインのみの部分配列になっている。
 ```
 $ ls COGs | wc -l
