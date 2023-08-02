@@ -68,7 +68,7 @@ $ diff =(c xyva l ../bin/fasta_to_tsv.pl l sort) =(c COGs/* l ../bin/fasta_to_ts
 
 
 ## 検証作業
-どの程度の遺伝子でドメイン分割が生じているかを見る.
+どの程度の遺伝子で、ドメイン分割が生じているかを見る.
 ```
 $ c xyva l g '>' l s 's/^>//' l pg '_\d+$' l s 's/_(\d+)$/\t$1/' l sort -k1,1 -k2,2n l r.wrap_field2.rb l cut 2 l fr
    2739 1,2
