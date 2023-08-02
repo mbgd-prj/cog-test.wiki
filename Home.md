@@ -61,7 +61,7 @@ $ c xyva l g '>' l wc -l
 ```
 ↑ 30,977ものドメインについては、配列情報のみがあり、クラスターが分からない. シングルトンなのか? 多分そうなのだろう.
 
-差分は以下のようにして分かる. ↓
+具体的な差分は以下のようにして分かる. ↓
 ```
 $ diff =(c xyva l ../bin/fasta_to_tsv.pl l sort) =(c COGs/* l ../bin/fasta_to_tsv.pl l sort)
 ```
