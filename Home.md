@@ -70,6 +70,8 @@ $ diff =(c xyva l ../bin/fasta_to_tsv.pl l sort) =(c COGs/* l ../bin/fasta_to_ts
 ```
 $ c xyva l ../bin/fasta_to_tsv.pl l cut 1 l s 's/_\d$//' l sort l uniq l wc -l
 104100
+$ c COGs/* l ../bin/fasta_to_tsv.pl l cut 1 l s 's/_\d$//' l sort l uniq l wc -l
+74057
 ```
 
 
